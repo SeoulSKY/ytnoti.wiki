@@ -1,1 +1,1 @@
-Welcome to the ytnoti wiki!
+The document is available [here](https://ytnoti.readthedocs.io/en/latest/)
